@@ -1,5 +1,5 @@
 # GTA police poller
 
-Last poll: 2026-12-20 10:33 UTC — 1 police in snapshot, 88207 total unique reports on the live map.
+Last poll: 2026-12-20 10:48 UTC — 2 police in snapshot, 88209 total unique reports on the live map.
 
 Live map: https://gta-police-worker.filip-pauzenberger.workers.dev
